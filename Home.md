@@ -1,5 +1,6 @@
 ## Welcome to the FluxedOS wiki!
 
+[THIS WIKI IS SUPER OUT OF DATE]
 
 I will do my best to explain the structure of the code as I go, but it will not up to date on every commit. 
 
